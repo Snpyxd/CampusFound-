@@ -1,0 +1,170 @@
+2026-02-27T07:03:58.227Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:03:58.398Z [console][log] [Fast Refresh] done in 276ms
+2026-02-27T07:04:11.580Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:04:11.809Z [console][log] [Fast Refresh] done in 227ms
+2026-02-27T07:04:12.000Z [console][debug] __ORCHIDS_NAVIGATE__ http://localhost:3000/
+2026-02-27T07:04:17.695Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:04:17.878Z [console][log] [Fast Refresh] done in 266ms
+2026-02-27T07:04:18.142Z [console][debug] __ORCHIDS_NAVIGATE__ http://localhost:3000/
+2026-02-27T07:04:18.155Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:04:18.177Z [console][log] [Fast Refresh] done in 125ms
+2026-02-27T07:03:05.918Z [network][GET 200] 
+  response: 2:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/next-devtools/userspace/app/segment-explorer-node.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"SegmentViewNode"]
+4:"$Sreact.fragment"
+19:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/components/layout-router.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"default"]
+1b:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/components/render-from-template-context.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"default"]
+2a:I["[project]/orchids-projects/azure-cephalopod/src/components/ui/sonner.tsx [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_layout_tsx_8da86996._.js"],"Toaster"]
+2c:I["[project]/orchids-projects/azure-cephalopod/node_modules/orchids-visual-edits/dist/index.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_layout_tsx_8da86996._.js"],"VisualEditsMessenger"]
+3f:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cep... [truncated]
+2026-02-27T07:03:26.048Z [network][GET 200] 
+  response: 2:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/next-devtools/userspace/app/segment-explorer-node.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"SegmentViewNode"]
+4:"$Sreact.fragment"
+19:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/components/layout-router.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"default"]
+1b:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/components/render-from-template-context.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"default"]
+2a:I["[project]/orchids-projects/azure-cephalopod/src/components/ui/sonner.tsx [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_layout_tsx_8da86996._.js"],"Toaster"]
+2c:I["[project]/orchids-projects/azure-cephalopod/node_modules/orchids-visual-edits/dist/index.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_layout_tsx_8da86996._.js"],"VisualEditsMessenger"]
+3f:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cep... [truncated]
+2026-02-27T07:03:33.147Z [network][GET 200] 
+  response: 2:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/next-devtools/userspace/app/segment-explorer-node.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"SegmentViewNode"]
+4:"$Sreact.fragment"
+19:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/components/layout-router.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"default"]
+1b:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/components/render-from-template-context.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"default"]
+2a:I["[project]/orchids-projects/azure-cephalopod/src/components/ui/sonner.tsx [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_layout_tsx_8da86996._.js"],"Toaster"]
+2c:I["[project]/orchids-projects/azure-cephalopod/node_modules/orchids-visual-edits/dist/index.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_layout_tsx_8da86996._.js"],"VisualEditsMessenger"]
+3f:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cep... [truncated]
+2026-02-27T07:03:33.506Z [network][GET 200] 
+  response: 2:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/next-devtools/userspace/app/segment-explorer-node.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"SegmentViewNode"]
+4:"$Sreact.fragment"
+19:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/components/layout-router.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"default"]
+1b:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/components/render-from-template-context.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"default"]
+2a:I["[project]/orchids-projects/azure-cephalopod/src/components/ui/sonner.tsx [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_layout_tsx_8da86996._.js"],"Toaster"]
+2c:I["[project]/orchids-projects/azure-cephalopod/node_modules/orchids-visual-edits/dist/index.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_layout_tsx_8da86996._.js"],"VisualEditsMessenger"]
+3f:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cep... [truncated]
+2026-02-27T07:03:33.868Z [network][GET 200] 
+  response: 2:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/next-devtools/userspace/app/segment-explorer-node.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"SegmentViewNode"]
+4:"$Sreact.fragment"
+19:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/components/layout-router.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"default"]
+1b:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/components/render-from-template-context.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"default"]
+2a:I["[project]/orchids-projects/azure-cephalopod/src/components/ui/sonner.tsx [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_layout_tsx_8da86996._.js"],"Toaster"]
+2c:I["[project]/orchids-projects/azure-cephalopod/node_modules/orchids-visual-edits/dist/index.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_layout_tsx_8da86996._.js"],"VisualEditsMessenger"]
+3f:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cep... [truncated]
+2026-02-27T07:03:34.190Z [network][GET 200] 
+  response: 2:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/next-devtools/userspace/app/segment-explorer-node.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"SegmentViewNode"]
+4:"$Sreact.fragment"
+19:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/components/layout-router.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"default"]
+1b:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/components/render-from-template-context.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"default"]
+2a:I["[project]/orchids-projects/azure-cephalopod/src/components/ui/sonner.tsx [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_layout_tsx_8da86996._.js"],"Toaster"]
+2c:I["[project]/orchids-projects/azure-cephalopod/node_modules/orchids-visual-edits/dist/index.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_layout_tsx_8da86996._.js"],"VisualEditsMessenger"]
+3f:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cep... [truncated]
+2026-02-27T07:03:34.520Z [network][GET 200] 
+  response: 2:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/next-devtools/userspace/app/segment-explorer-node.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"SegmentViewNode"]
+4:"$Sreact.fragment"
+19:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/components/layout-router.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"default"]
+1b:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/components/render-from-template-context.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"default"]
+2a:I["[project]/orchids-projects/azure-cephalopod/src/components/ui/sonner.tsx [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_layout_tsx_8da86996._.js"],"Toaster"]
+2c:I["[project]/orchids-projects/azure-cephalopod/node_modules/orchids-visual-edits/dist/index.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_layout_tsx_8da86996._.js"],"VisualEditsMessenger"]
+3f:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cep... [truncated]
+2026-02-27T07:03:34.927Z [network][GET 200] 
+  response: 2:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/next-devtools/userspace/app/segment-explorer-node.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"SegmentViewNode"]
+4:"$Sreact.fragment"
+19:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/components/layout-router.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"default"]
+1b:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/components/render-from-template-context.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"default"]
+2a:I["[project]/orchids-projects/azure-cephalopod/src/components/ui/sonner.tsx [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_layout_tsx_8da86996._.js"],"Toaster"]
+2c:I["[project]/orchids-projects/azure-cephalopod/node_modules/orchids-visual-edits/dist/index.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_layout_tsx_8da86996._.js"],"VisualEditsMessenger"]
+3f:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cep... [truncated]
+2026-02-27T07:04:11.965Z [network][GET 200] 
+  response: 2:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/next-devtools/userspace/app/segment-explorer-node.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"SegmentViewNode"]
+4:"$Sreact.fragment"
+19:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/components/layout-router.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"default"]
+1b:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/components/render-from-template-context.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"default"]
+2a:I["[project]/orchids-projects/azure-cephalopod/src/components/ui/sonner.tsx [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_layout_tsx_8da86996._.js"],"Toaster"]
+2c:I["[project]/orchids-projects/azure-cephalopod/node_modules/orchids-visual-edits/dist/index.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_layout_tsx_8da86996._.js"],"VisualEditsMessenger"]
+3f:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cep... [truncated]
+2026-02-27T07:04:18.107Z [network][GET 200] 
+  response: 2:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/next-devtools/userspace/app/segment-explorer-node.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"SegmentViewNode"]
+4:"$Sreact.fragment"
+19:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/components/layout-router.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"default"]
+1b:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/components/render-from-template-context.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_next_dist_34aba1c6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_favicon_ico_mjs_87aa1f8f._.js"],"default"]
+2a:I["[project]/orchids-projects/azure-cephalopod/src/components/ui/sonner.tsx [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_layout_tsx_8da86996._.js"],"Toaster"]
+2c:I["[project]/orchids-projects/azure-cephalopod/node_modules/orchids-visual-edits/dist/index.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_app_layout_tsx_8da86996._.js"],"VisualEditsMessenger"]
+3f:I["[project]/orchids-projects/azure-cephalopod/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)",["/_next/static/chunks/281dc_bea191f6._.js","/_next/static/chunks/orchids-projects_azure-cephalopod_src_components_ui_sonner_tsx_79f634f9._.js","/_next/static/chunks/orchids-projects_azure-cep... [truncated]
+2026-02-27T07:04:49.176Z [console][log] [Fast Refresh] done in 285ms
+2026-02-27T07:04:49.383Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:04:49.535Z [console][log] [Fast Refresh] done in 266ms
+2026-02-27T07:04:52.074Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:04:52.257Z [console][log] [Fast Refresh] done in 296ms
+2026-02-27T07:05:00.019Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:05:00.028Z [console][log] [Fast Refresh] done in 128ms
+2026-02-27T07:05:00.474Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:05:00.540Z [console][log] [Fast Refresh] done in 167ms
+2026-02-27T07:05:01.773Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:05:01.929Z [console][log] [Fast Refresh] done in 261ms
+2026-02-27T07:05:54.007Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:05:54.040Z [console][log] [Fast Refresh] done in 142ms
+2026-02-27T07:06:23.156Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:06:23.352Z [console][log] [Fast Refresh] done in 302ms
+2026-02-27T07:04:49.176Z [console][log] [Fast Refresh] done in 285ms
+2026-02-27T07:04:49.383Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:04:49.535Z [console][log] [Fast Refresh] done in 266ms
+2026-02-27T07:04:52.074Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:04:52.257Z [console][log] [Fast Refresh] done in 296ms
+2026-02-27T07:05:00.019Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:05:00.028Z [console][log] [Fast Refresh] done in 128ms
+2026-02-27T07:05:00.474Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:05:00.540Z [console][log] [Fast Refresh] done in 167ms
+2026-02-27T07:05:01.773Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:05:01.929Z [console][log] [Fast Refresh] done in 261ms
+2026-02-27T07:05:54.007Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:05:54.040Z [console][log] [Fast Refresh] done in 142ms
+2026-02-27T07:06:23.156Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:06:23.352Z [console][log] [Fast Refresh] done in 302ms
+2026-02-27T07:04:49.176Z [console][log] [Fast Refresh] done in 285ms
+2026-02-27T07:04:49.383Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:04:49.535Z [console][log] [Fast Refresh] done in 266ms
+2026-02-27T07:04:52.074Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:04:52.257Z [console][log] [Fast Refresh] done in 296ms
+2026-02-27T07:05:00.019Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:05:00.028Z [console][log] [Fast Refresh] done in 128ms
+2026-02-27T07:05:00.474Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:05:00.540Z [console][log] [Fast Refresh] done in 167ms
+2026-02-27T07:05:01.773Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:05:01.929Z [console][log] [Fast Refresh] done in 261ms
+2026-02-27T07:05:54.007Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:05:54.040Z [console][log] [Fast Refresh] done in 142ms
+2026-02-27T07:06:23.156Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:06:23.352Z [console][log] [Fast Refresh] done in 302ms
+2026-02-27T07:04:49.176Z [console][log] [Fast Refresh] done in 285ms
+2026-02-27T07:04:49.383Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:04:49.535Z [console][log] [Fast Refresh] done in 266ms
+2026-02-27T07:04:52.074Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:04:52.257Z [console][log] [Fast Refresh] done in 296ms
+2026-02-27T07:05:00.019Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:05:00.028Z [console][log] [Fast Refresh] done in 128ms
+2026-02-27T07:05:00.474Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:05:00.540Z [console][log] [Fast Refresh] done in 167ms
+2026-02-27T07:05:01.773Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:05:01.929Z [console][log] [Fast Refresh] done in 261ms
+2026-02-27T07:05:54.007Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:05:54.040Z [console][log] [Fast Refresh] done in 142ms
+2026-02-27T07:06:23.156Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:06:23.352Z [console][log] [Fast Refresh] done in 302ms
+2026-02-27T07:04:48.307Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:04:48.523Z [console][log] [Fast Refresh] done in 329ms
+2026-02-27T07:04:48.722Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:04:48.880Z [console][log] [Fast Refresh] done in 274ms
+2026-02-27T07:04:49.019Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:04:49.176Z [console][log] [Fast Refresh] done in 285ms
+2026-02-27T07:04:49.383Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:04:49.535Z [console][log] [Fast Refresh] done in 266ms
+2026-02-27T07:04:52.074Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:04:52.257Z [console][log] [Fast Refresh] done in 296ms
+2026-02-27T07:05:00.019Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:05:00.028Z [console][log] [Fast Refresh] done in 128ms
+2026-02-27T07:05:00.474Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:05:00.540Z [console][log] [Fast Refresh] done in 167ms
+2026-02-27T07:05:01.773Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:05:01.929Z [console][log] [Fast Refresh] done in 261ms
+2026-02-27T07:05:54.007Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:05:54.040Z [console][log] [Fast Refresh] done in 142ms
+2026-02-27T07:06:23.156Z [console][log] [Fast Refresh] rebuilding
+2026-02-27T07:06:23.352Z [console][log] [Fast Refresh] done in 302ms
